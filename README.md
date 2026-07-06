@@ -183,8 +183,8 @@ MSc Electronics & Information Technology
 Cloud Architecture | Enterprise Infrastructure | AWS | Solution Architecture
 
 LinkedIn:
-(Add your LinkedIn URL)
+https://www.linkedin.com/in/ebuka-kelvin-onyeogu/
 
 GitHub:
-(Add your GitHub profile)
+https://github.com/kelvinkabe
 
