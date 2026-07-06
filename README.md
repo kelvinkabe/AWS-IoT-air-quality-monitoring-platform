@@ -105,7 +105,7 @@ The solution follows AWS security best practices including:
 - Encryption at rest
 - CloudWatch monitoring and logging
 
----
+----
 
 # Scalability
 
